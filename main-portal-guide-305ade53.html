@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>再访 · 收藏一段 lottery 故事</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Georgia", "Noto Serif SC", "Songti SC", serif;
+      background: linear-gradient(145deg, #fef2e6 0%, #fbe9d7 45%, #f5dcc8 100%);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 1.5rem;
+      line-height: 1.7;
+      color: #3d2e22;
+    }
+
+    .card {
+      max-width: 760px;
+      width: 100%;
+      background: #fffcf9;
+      padding: 2.8rem 2.8rem 3rem;
+      border-radius: 40px 40px 36px 36px;
+      box-shadow: 0 15px 40px rgba(130, 80, 40, 0.12), 0 6px 12px rgba(160, 100, 60, 0.06);
+      transition: box-shadow 0.3s ease;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 500;
+      letter-spacing: 0.02em;
+      color: #6f4d35;
+      border-left: 8px solid #e6b48c;
+      padding-left: 1.2rem;
+      margin-bottom: 0.6rem;
+    }
+
+    .subhead {
+      font-size: 1.05rem;
+      color: #8d6b52;
+      margin-bottom: 2.2rem;
+      padding-left: 2rem;
+      font-style: italic;
+      font-weight: 300;
+    }
+
+    .content p {
+      margin-bottom: 1.6rem;
+      text-indent: 2em;
+      word-break: break-word;
+    }
+
+    .content p:first-of-type {
+      text-indent: 0;
+      font-size: 1.1rem;
+      background: #fcf5ed;
+      padding: 1.2rem 1.8rem;
+      border-radius: 32px 32px 20px 20px;
+      color: #4e3828;
+    }
+
+    .quote-note {
+      background: #f7ede3;
+      padding: 1.4rem 2rem;
+      margin: 2rem 0 2.2rem;
+      border-radius: 60px 18px 60px 18px;
+      font-size: 0.98rem;
+      color: #5b4030;
+      border: 1px solid #edd7c6;
+      box-shadow: inset 0 0 0 1px rgba(255, 245, 235, 0.6);
+    }
+
+    .quote-note em {
+      font-style: normal;
+      background: #dbbca4;
+      color: #2c1b11;
+      padding: 0.1rem 0.6rem;
+      border-radius: 30px;
+      font-size: 0.9rem;
+      margin-right: 0.2rem;
+    }
+
+    .inline-link {
+      color: #9f6f4f;
+      text-decoration: none;
+      border-bottom: 2px dotted #dbb89a;
+      font-weight: 400;
+      padding: 0.02rem 0.2rem;
+      transition: all 0.2s ease;
+      border-radius: 12px;
+      background: transparent;
+    }
+
+    .inline-link:hover {
+      background: #edd7c6;
+      border-bottom: 2px solid #a57b5b;
+      color: #3b291d;
+      text-decoration: none;
+    }
+
+    .faq-mini {
+      margin: 2.5rem 0 1.8rem;
+      padding: 1.2rem 1.8rem;
+      background: #fcf8f3;
+      border-radius: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 0.9rem;
+    }
+
+    .faq-item {
+      display: flex;
+      align-items: baseline;
+      gap: 0.6rem;
+    }
+
+    .faq-q {
+      font-weight: 500;
+      color: #7c5b42;
+      min-width: 4.2rem;
+      font-size: 0.92rem;
+    }
+
+    .faq-a {
+      color: #4d382a;
+      font-size: 0.94rem;
+    }
+
+    .signature {
+      margin-top: 2.8rem;
+      text-align: right;
+      padding-top: 1.2rem;
+      border-top: 1px solid #e9d6c7;
+      font-size: 0.9rem;
+      color: #7f624b;
+      letter-spacing: 0.5px;
+    }
+
+    .signature span {
+      display: inline-block;
+      background: #e1cbb9;
+      padding: 0.2rem 1rem 0.3rem;
+      border-radius: 40px;
+      font-size: 0.8rem;
+      color: #2f1f15;
+    }
+
+    @media (max-width: 550px) {
+      body {
+        padding: 0.8rem;
+      }
+
+      .card {
+        padding: 2rem 1.5rem 2.2rem;
+        border-radius: 28px 28px 24px 24px;
+      }
+
+      h1 {
+        font-size: 1.5rem;
+        padding-left: 0.8rem;
+        border-left-width: 6px;
+      }
+
+      .subhead {
+        font-size: 0.95rem;
+        padding-left: 1rem;
+        margin-bottom: 1.8rem;
+      }
+
+      .content p:first-of-type {
+        font-size: 1rem;
+        padding: 1rem 1.2rem;
+      }
+
+      .quote-note {
+        padding: 1rem 1.2rem;
+        margin: 1.5rem 0;
+      }
+
+      .faq-mini {
+        padding: 1rem 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>再次走向同一个地方</h1>
+    <div class="subhead">—— 那扇门背后，是值得收藏的 lottery</div>
+
+    <div class="content">
+      <p>
+        有些页面你只打开一次，有些你却想留下来。从几个星期前第一次遇见 <a href="https://main-portal-lottery.com" class="inline-link">lottery</a> 开始，那个界面就悄悄驻进了书签栏的角落。不是因为它多么喧哗，而是每次重新加载，总有一种恰好稳妥的感觉——像老茶馆里你常坐的那张椅子，不必开口，便有人为你续上温热。
+      </p>
+
+      <p>
+        回来这件事，本身不需要理由。但当浏览器收藏夹日渐拥挤，你依然愿意为它留一个位置，大概是它从不催促你做出选择。没有弹窗，没有倒数的紧迫，也没有催促你立刻下注的暗示。它只是安静地摆在那里，像一个始终点着灯的窗口。
+      </p>
+
+      <p>
+        我试过把链接发给朋友，对方问“这是什么”。我说，就是一个简单的 lottery 页面，但每次回来都能看到不同的色彩和节奏。它不惊艳，却有种让人想再度推开门的引力。相比那些需要注册、绑定、验证的流程，它保持着某种老派而克制的距离感。
+      </p>
+
+      <div class="quote-note">
+        <em>📌 提示</em> 如果你也曾在某个深夜或清晨无意间打开过这个页面，不妨把它留在书签栏——不必每天点开，但你知道它一直在那里。偶尔回来，就像翻阅一本旧笔记，总能读到几句未曾留意的话。
+      </div>
+
+      <p>
+        有人问我，一个 lottery 页面有什么好收藏的？我想了想，大概因为它不像工具，更像一个安静的入口。没有强制推送，没有积分体系，甚至连引导文字都很少。你打开，浏览，合上——整个过程由你自己掌控。在信息过载的时代，这种克制反而成为稀缺品。
+      </p>
+
+      <p>
+        后来我习惯了每隔几天回访一次。有时候页面内容会微妙地变化：标题换了一个视角，排版略有调整，或者某段提示文字更新了措辞。没有通知，没有公告，你需要亲自发现。这种“等待被发现”的细节，本身就是一种邀请。
+      </p>
+
+      <div class="faq-mini">
+        <div class="faq-item">
+          <span class="faq-q">问：</span>
+          <span class="faq-a">为什么要把一个 lottery 页面放进收藏夹？</span>
+        </div>
+        <div class="faq-item">
+          <span class="faq-q">答：</span>
+          <span class="faq-a">有些地方你不需要每天都去，但你知道它一直在那里，安静地亮着灯。lottery 就是这样一个存在——不打扰，但值得回访。</span>
+        </div>
+        <div class="faq-item" style="margin-top:0.3rem;">
+          <span class="faq-q">问：</span>
+          <span class="faq-a">如果忘记了链接怎么办？</span>
+        </div>
+        <div class="faq-item">
+          <span class="faq-q">答：</span>
+          <span class="faq-a">记住 main-portal-lottery.com 就好。或者，在书签里搜索“lottery”，它就在那里。</span>
+        </div>
+      </div>
+
+      <p>
+        这篇文章不是推荐，也不是测评。它更像一张手写的便签，夹在那扇门的缝隙里。如果你恰好路过，愿意推开它第二次、第三次，那便是它全部的期待。
+      </p>
+    </div>
+
+    <div class="signature">
+      <span>📖 常回来看看</span>
+      <span style="margin-left:0.6rem;">· 收藏即重逢</span>
+    </div>
+  </div>
+</body>
+</html>
